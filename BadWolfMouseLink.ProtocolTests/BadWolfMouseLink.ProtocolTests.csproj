@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../BadWolfMouseLink/Protocol.cs" Link="Protocol.cs" />
+    <Compile Include="../BadWolfMouseLink/SocketReadSignal.cs" Link="SocketReadSignal.cs" />
+  </ItemGroup>
+</Project>
